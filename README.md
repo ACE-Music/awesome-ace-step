@@ -85,6 +85,7 @@ ACE-Step is a hybrid architecture combining a Language Model planner with a Diff
 | **ProdIA-MAX** (ElWalki) | Node.js + Python | Fork of ace-step-ui with AI Chat Assistant (multi-LLM), Audio Codes conditioning, Voice Recorder + Whisper, Chord Progression Editor, Windows one-click setup | [GitHub](https://github.com/ElWalki/ProdIA_Max-Ace-Step-UI_Ace-Step-v1.5) |
 | **ACE-Step-RADIO** | Python | Continuous radio-style music stream powered by ACE-Step — auto-generates and plays songs back-to-back | [GitHub](https://github.com/PasiKoodaa/ACE-Step-RADIO) |
 | **Majik's Music Studio** | Swift/SwiftUI (macOS), GTK4 (Linux) | Free native desktop app (Apache 2.0). All 7 generation modes, full MLX acceleration on Apple Silicon, ACE Music Cloud integration, publishing to [majiks.online](https://majiks.online) (800+ tracks). Official ACE-Step partner. | [GitHub](https://github.com/Majiks-Studio/majiks-music-studio) |
+| **Biniru Music Lab** (Biniruprojects) | Python (FastAPI) + HTML/JS | Made for AMD GPUs on Windows (ROCm 7.2). One double-click installs ACE-Step 1.5 in its own environment: PC check first, every package pinned and hash-checked, GPU test at the end. Suno-style Create and Remix, Cover with YuE2, a library that keeps every song's recipe, projects, audio tools, LoRA search on HuggingFace, GPU panel and benchmark. MIT | [GitHub](https://github.com/Biniruprojects/biniru-music-lab) |
 
 ## ComfyUI
 
