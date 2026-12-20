@@ -106,6 +106,7 @@ ACE-Step is a hybrid architecture combining a Language Model planner with a Diff
 | **ACE-Step-1.5-for-windows** (sdbds) | LoRA and LoKR training with GPU memory offloading optimizations; integrated Gradio UI with style management and 4-language support | [GitHub](https://github.com/sdbds/ACE-Step-1.5-for-windows/tree/qinglong) |
 | **ComfyUI-FL-AceStep-Training** | End-to-end LoRA training inside ComfyUI with auto-labeling and live monitoring | [GitHub](https://github.com/filliptm/ComfyUI-FL-AceStep-Training) |
 | Ace-Step-1.5-Dataset-Manager | Desktop tool (Qt/C++) for editing LoRA training datasets: per-track caption, lyrics, BPM, key, audio preview | [GitHub](https://github.com/Neyroslav/Ace-Step-1.5-Dataset-Manager) |
+| **acestep-mlx-trainer** | MLX LoRA and LoKr adapter training for ACE-Step 1.5 Base 2B and XL Base on Apple Silicon. Includes a reproducible comparison against PyTorch MPS. | [GitHub](https://github.com/itsuzef/acestep-mlx-trainer) |
 
 ## Data Annotation
 
