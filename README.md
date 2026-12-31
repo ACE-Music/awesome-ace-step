@@ -154,6 +154,7 @@ A comparison of notable open-source music generation projects alongside ACE-Step
 | Install ACE-Step 1.5 with UV | Git + UV package manager setup | [PandaiTech](https://pandaitech.my/alpha/how-to-install-ace-step-15-using-git-and-the-uv-pa-ef9fe2df) |
 | ACE-Step 1.5 DeepWiki | Architecture deep-dive, code walkthrough, Gradio UI internals | [DeepWiki](https://deepwiki.com/ace-step/ACE-Step-1.5) |
 | ACE Studio | Professional AI music production suite | [acestudio.ai](https://docs.acestudio.ai/) |
+| ACE-Step on an 8 GB laptop (Spanish) | Real timings on an RTX 2070, low-VRAM flags and a fix for newer Gradio versions | [TECNONCET](https://www.tecnoncet.com/2026/12/ace-step-en-un-portatil-con-8-gb-mi.html) |
 
 ## Papers
 
